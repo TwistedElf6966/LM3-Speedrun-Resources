@@ -8,4 +8,5 @@ This is the central resource site for routes, tricks, setup guides, and LiveSpli
 * **Splits & Downloads:** Ready-to-use `.lss` split files and practice saves.
 
 ## Featured Video
-(https://ytimg.com/vi/XT-hf9VaJg8/0.jpg)](https://youtube.com)
+Watch the Luigi's Mansion 3 Any% World Record (2:17:24) on YouTube:
+https://www.youtube.com/watch?v=XT-hf9VaJg8
