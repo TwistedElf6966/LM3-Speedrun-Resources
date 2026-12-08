@@ -8,4 +8,5 @@ This is the central resource site for routes, tricks, setup guides, and LiveSpli
 * **Splits & Downloads:** Ready-to-use `.lss` split files and practice saves.
 
 ## Featured Video
-[Watch World Record / Tutorial](https://youtube.com/watch?v=XT-hf9VaJg8 ':include :type=iframe width=100% height=400px')
+[![Luigi's Mansion 3 Speedrun Any% in 2:17:24 (World Record)](https://youtube.com)](https://www.youtube.com/watch?v=XT-hf9VaJg8)
+
