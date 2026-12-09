@@ -54,17 +54,17 @@
       transition: opacity 0.15s ease, transform 0.2s ease;
     }
 
-    .side-menu.dropdown-box details summary:hover,
-    .side-menu.dropdown-box details summary:focus-visible {
+    .side-menu.dropdown-box details summary:hover {
       color: #86efac;
       background-color: rgba(134, 239, 172, 0.06);
+    }
+
+    .side-menu.dropdown-box details summary:focus {
       outline: none;
     }
 
-    /* Reveal arrow on hover, focus, or when open */
-    .side-menu.dropdown-box details summary:hover::after,
-    .side-menu.dropdown-box details summary:focus-visible::after,
-    .side-menu.dropdown-box details[open] summary::after {
+    /* Reveal arrow strictly on hover */
+    .side-menu.dropdown-box details summary:hover::after {
       opacity: 1;
     }
 
@@ -262,11 +262,13 @@
     const sections = document.querySelectorAll('.strat-section');
     const dropdowns = document.querySelectorAll('.side-menu details');
 
-    // Close any open dropdown when clicking outside of it
+    // Close any open dropdown when clicking outside of it and clear focus
     document.addEventListener('click', (e) => {
       dropdowns.forEach(details => {
         if (details.hasAttribute('open') && !details.contains(e.target)) {
           details.removeAttribute('open');
+          const summary = details.querySelector('summary');
+          if (summary) summary.blur();
         }
       });
     });
