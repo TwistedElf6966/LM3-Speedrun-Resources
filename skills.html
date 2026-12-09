@@ -45,22 +45,28 @@
       color: #2c7a4b;
     }
 
-    /* TWO-COLUMN PAGE LAYOUT (LEFT SIDEBAR + CONTENT) */
+    /* PAGE LAYOUT (FAR-LEFT SIDEBAR + CENTERED CONTENT) */
     .page-layout {
       display: flex;
-      max-width: 1150px;
-      margin: 30px auto;
+      margin: 30px 0;
       padding: 0 25px;
       gap: 35px;
       align-items: flex-start;
     }
 
-    /* STICKY LEFT COLUMN LIST */
-    .side-menu {
+    /* STICKY WRAPPER FOR BOTH LEFT BOXES */
+    .sidebar-stack {
       position: sticky;
       top: 85px;
       width: 230px;
       flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px; /* Controls the vertical space between the two boxes */
+    }
+
+    /* INDIVIDUAL SIDEBAR BOX */
+    .side-menu {
       background: #f8fafc;
       border: 1px solid #cbd5e1;
       border-radius: 6px;
@@ -84,6 +90,9 @@
       margin-bottom: 4px;
       transition: background-color 0.15s ease;
     }
+    .side-menu a:last-child {
+      margin-bottom: 0;
+    }
     .side-menu a:hover {
       background-color: #cbd5e1;
       color: #1e293b;
@@ -97,6 +106,8 @@
     /* MAIN CONTENT COLUMN */
     main {
       flex: 1;
+      max-width: 850px;
+      margin: 0 auto;
       min-width: 0;
     }
     h1, h2 {
@@ -125,10 +136,9 @@
       .page-layout {
         flex-direction: column;
       }
-      .side-menu {
+      .sidebar-stack {
         position: static;
         width: 100%;
-        box-sizing: border-box;
       }
     }
   </style>
@@ -148,13 +158,23 @@
   <!-- TWO-COLUMN CONTAINER -->
   <div class="page-layout">
 
-    <!-- STICKY LEFT SIDEBAR LIST -->
-    <aside class="side-menu">
-      <h3>Strats List</h3>
-      <a href="#burst-movement">Burst Movement</a>
-      <a href="#slam-cancel">Slam Canceling</a>
-      <a href="#gooigi-swap">Quick Gooigi Swap</a>
-      <a href="#fast-strobulb">Fast Strobulb Charge</a>
+    <!-- STICKY LEFT SIDEBAR WITH TWO STACKED BOXES -->
+    <aside class="sidebar-stack">
+
+      <!-- TOP BOX: MOVEMENT -->
+      <div class="side-menu">
+        <h3>Movement</h3>
+        <a href="#burst-movement">Burst Movement</a>
+        <a href="#gooigi-swap">Quick Gooigi Swap</a>
+      </div>
+
+      <!-- BOTTOM BOX: COMBAT -->
+      <div class="side-menu">
+        <h3>Combat</h3>
+        <a href="#slam-cancel">Slam Canceling</a>
+        <a href="#fast-strobulb">Fast Strobulb Charge</a>
+      </div>
+
     </aside>
 
     <!-- MAIN CONTENT AREA -->
@@ -166,13 +186,13 @@
         <p>Explanation and GIF/video here.</p>
       </div>
 
-      <div id="slam-cancel" class="strat-section">
-        <h2>Slam Canceling</h2>
+      <div id="gooigi-swap" class="strat-section">
+        <h2>Quick Gooigi Swap</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
-      <div id="gooigi-swap" class="strat-section">
-        <h2>Quick Gooigi Swap</h2>
+      <div id="slam-cancel" class="strat-section">
+        <h2>Slam Canceling</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
