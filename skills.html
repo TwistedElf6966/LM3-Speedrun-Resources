@@ -45,7 +45,7 @@
       color: #2c7a4b;
     }
 
-    /* PAGE LAYOUT (FAR-LEFT SIDEBAR + CENTERED CONTENT) */
+    /* PAGE LAYOUT */
     .page-layout {
       display: flex;
       margin: 30px 0;
@@ -62,7 +62,7 @@
       flex-shrink: 0;
       display: flex;
       flex-direction: column;
-      gap: 16px; /* Controls the vertical space between the two boxes */
+      gap: 16px;
     }
 
     /* INDIVIDUAL SIDEBAR BOX */
@@ -97,8 +97,9 @@
       background-color: #cbd5e1;
       color: #1e293b;
     }
-    .side-menu a:focus,
-    .side-menu a:active {
+    /* ACTIVE SELECTED STRAT (MUST STAY BELOW :HOVER) */
+    .side-menu a.active,
+    .side-menu a.active:hover {
       background-color: #e6f4ea;
       color: #2c7a4b;
     }
@@ -131,7 +132,6 @@
       border-radius: 6px;
     }
 
-    /* STACK ON MOBILE PHONES */
     @media (max-width: 750px) {
       .page-layout {
         flex-direction: column;
@@ -164,7 +164,7 @@
       <!-- TOP BOX: MOVEMENT -->
       <div class="side-menu">
         <h3>Movement</h3>
-        <a href="#burst-movement">Burst Movement</a>
+        <a href="#burst-movement" class="active">Burst Movement</a>
         <a href="#gooigi-swap">Quick Gooigi Swap</a>
       </div>
 
@@ -203,6 +203,37 @@
     </main>
 
   </div>
+
+  <!-- HIGHLIGHTS SELECTED STRAT ON CLICK & SCROLL -->
+  <script>
+    const sideLinks = document.querySelectorAll('.side-menu a');
+    const sections = document.querySelectorAll('.strat-section');
+
+    sideLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        sideLinks.forEach(item => item.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 130;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      if (current) {
+        sideLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === '#' + current) {
+            link.classList.add('active');
+          }
+        });
+      }
+    });
+  </script>
 
 </body>
 </html>
