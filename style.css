@@ -91,6 +91,91 @@ nav a.active {
   color: #86efac;
 }
 
+/* COLLAPSIBLE SIDEBAR DROPDOWNS */
+.side-menu.dropdown-box {
+  padding: 0;
+  overflow: hidden;
+}
+.side-menu.dropdown-box details {
+  width: 100%;
+}
+.side-menu.dropdown-box details summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #a1a1aa;
+  line-height: 1.2;
+  user-select: none;
+  text-align: center;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.side-menu.dropdown-box details summary::before {
+  content: "";
+  width: 13px;
+  flex-shrink: 0;
+}
+.side-menu.dropdown-box details summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin-left: 7px;
+  margin-bottom: 2px;
+  flex-shrink: 0;
+  border-right: 2px solid #86efac;
+  border-bottom: 2px solid #86efac;
+  transform: rotate(45deg);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.side-menu.dropdown-box details summary:hover {
+  color: #86efac;
+  background-color: rgba(134, 239, 172, 0.06);
+}
+.side-menu.dropdown-box details summary:focus {
+  outline: none;
+}
+.side-menu.dropdown-box details summary:hover::after {
+  opacity: 1;
+}
+.side-menu.dropdown-box details summary::-webkit-details-marker {
+  display: none;
+}
+.side-menu.dropdown-box details[open] summary {
+  color: #ffffff;
+  border-bottom: 1px solid #3f3f46;
+}
+.dropdown-scroll {
+  max-height: 240px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 10px 14px;
+  text-align: center;
+}
+.dropdown-scroll a {
+  text-align: center;
+}
+.dropdown-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.dropdown-scroll::-webkit-scrollbar-track {
+  background: #18181b;
+  border-radius: 3px;
+}
+.dropdown-scroll::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+}
+.dropdown-scroll::-webkit-scrollbar-thumb:hover {
+  background: #86efac;
+}
+
 /* MAIN CONTENT */
 main {
   max-width: 850px;
