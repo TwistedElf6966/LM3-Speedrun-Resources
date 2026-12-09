@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movement & Combat - LM3 Speedrun Resources</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #2c3e50;
+      margin: 0;
+      padding: 0;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: #f1f5f9;
+      border-bottom: 1px solid #cbd5e1;
+      padding: 15px 30px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      z-index: 1000;
+    }
+    nav a {
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 6px;
+      transition: background-color 0.15s ease;
+    }
+    nav a:hover {
+      background-color: #cbd5e1;
+      color: #1e293b;
+    }
+    nav a.active {
+      background-color: #e6f4ea;
+      color: #2c7a4b;
+    }
+    main {
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 25px;
+    }
+    h1, h2 {
+      text-align: center;
+      border-bottom: 1px solid #eaecef;
+      padding-bottom: 8px;
+    }
+    p.intro {
+      text-align: center;
+    }
+
+    /* CLICKABLE JUMP BOXES GRID */
+    .strat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 30px 0 50px 0;
+    }
+    .strat-box {
+      display: block;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 16px 20px;
+      text-align: center;
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+    .strat-box:hover {
+      background: #e6f4ea;
+      border-color: #2c7a4b;
+      color: #2c7a4b;
+      transform: translateY(-2px);
+    }
+
+    /* STRAT DETAIL SECTIONS */
+    .strat-section {
+      scroll-margin-top: 85px;
+      margin-bottom: 60px;
+      padding-bottom: 30px;
+      border-bottom: 2px solid #f1f5f9;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 6px;
+      display: block;
+      margin: 15px auto;
+    }
+    iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      height: auto;
+      border: none;
+      border-radius: 6px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY TOP BAR -->
+  <nav>
+    <a href="index.html">Main Hub</a>
+    <a href="setup.html">Getting Started</a>
+    <a href="seed.html">The Seed</a>
+    <a href="skills.html" class="active">Movement & Combat</a>
+    <a href="tech.html">Main Glitches & Strats</a>
+    <a href="splits.html">Splits & Downloads</a>
+  </nav>
+
+  <!-- MAIN PAGE CONTENT -->
+  <main>
+    <h1>Movement & Combat</h1>
+    <p class="intro">Click any strat below to jump straight to its explanation and visual demonstration.</p>
+
+    <!-- CLICKABLE JUMP BOXES -->
+    <div class="strat-grid">
+      <a href="#burst-movement" class="strat-box">Burst Movement</a>
+      <a href="#slam-cancel" class="strat-box">Slam Canceling</a>
+      <a href="#gooigi-swap" class="strat-box">Quick Gooigi Swap</a>
+      <a href="#fast-strobulb" class="strat-box">Fast Strobulb Charge</a>
+    </div>
+
+    <!-- STRAT 1 -->
+    <div id="burst-movement" class="strat-section">
+      <h2>Burst Movement</h2>
+      <p>Explain how the movement trick works, button inputs, and when to use it during a run.</p>
+      <!-- For an image or GIF, upload it to GitHub and use this line: -->
+      <!-- <img src="burst-movement.gif" alt="Burst Movement Demo"> -->
+    </div>
+
+    <!-- STRAT 2 -->
+    <div id="slam-cancel" class="strat-section">
+      <h2>Slam Canceling</h2>
+      <p>Explain how to cancel ghost slam animations to save time in combat rooms.</p>
+      <!-- Or paste a YouTube Share -> Embed iframe here -->
+    </div>
+
+    <!-- STRAT 3 -->
+    <div id="gooigi-swap" class="strat-section">
+      <h2>Quick Gooigi Swap</h2>
+      <p>Explain how to position Gooigi and swap back without losing momentum.</p>
+    </div>
+
+    <!-- STRAT 4 -->
+    <div id="fast-strobulb" class="strat-section">
+      <h2>Fast Strobulb Charge</h2>
+      <p>Explain the timing for minimal flash charge against ghosts.</p>
+    </div>
+
+  </main>
+
+</body>
+</html>
