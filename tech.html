@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Main Glitches & Strats - LM3 Speedrun Resources</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- STICKY TOP BAR -->
+  <nav>
+    <a href="index.html">Main Hub</a>
+    <a href="setup.html">Getting Started</a>
+    <a href="seed.html">The Seed</a>
+    <a href="skills.html">Movement & Combat</a>
+    <a href="tech.html" class="active">Main Glitches & Strats</a>
+    <a href="splits.html">Splits & Downloads</a>
+  </nav>
+
+  <!-- TWO-COLUMN CONTAINER -->
+  <div class="page-layout">
+
+    <!-- STICKY LEFT SIDEBAR WITH TWO STACKED BOXES -->
+    <aside class="sidebar-stack">
+
+      <!-- TOP BOX: MAJOR GLITCHES -->
+      <div class="side-menu">
+        <h3>Major Glitches</h3>
+        <a href="#oob-clips" class="active">Out-of-Bounds Clips</a>
+        <a href="#elevator-skips">Elevator & Button Skips</a>
+        <a href="#gooigi-desync">Gooigi Desync</a>
+      </div>
+
+      <!-- BOTTOM BOX: FLOOR & BOSS STRATS -->
+      <div class="side-menu">
+        <h3>Floor & Boss Strats</h3>
+        <a href="#early-floors">B1 – 5F Skips</a>
+        <a href="#mid-floors">6F – 11F Strats</a>
+        <a href="#late-floors">12F – King Boo</a>
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <main>
+      <h1>Main Glitches & Strats</h1>
+
+      <div id="oob-clips" class="strat-section">
+        <h2>Out-of-Bounds Clips</h2>
+        <p>Explanation and GIF/video here.</p>
+      </div>
+
+      <div id="elevator-skips" class="strat-section">
+        <h2>Elevator & Button Skips</h2>
+        <p>Explanation and GIF/video here.</p>
+      </div>
+
+      <div id="gooigi-desync" class="strat-section">
+        <h2>Gooigi Desync</h2>
+        <p>Explanation and GIF/video here.</p>
+      </div>
+
+      <div id="early-floors" class="strat-section">
+        <h2>B1 – 5F Skips</h2>
+        <p>Explanation and GIF/video here.</p>
+      </div>
+
+      <div id="mid-floors" class="strat-section">
+        <h2>6F – 11F Strats</h2>
+        <p>Explanation and GIF/video here.</p>
+      </div>
+
+      <div id="late-floors" class="strat-section">
+        <h2>12F – King Boo</h2>
+        <p>Explanation and GIF/video here.</p>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- HIGHLIGHTS SELECTED STRAT ON CLICK & SCROLL -->
+  <script>
+    const sideLinks = document.querySelectorAll('.side-menu a');
+    const sections = document.querySelectorAll('.strat-section');
+
+    sideLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        sideLinks.forEach(item => item.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 130;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      if (current) {
+        sideLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === '#' + current) {
+            link.classList.add('active');
+          }
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
