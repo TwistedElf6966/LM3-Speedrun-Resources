@@ -6,30 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
   <style>
-    /* Independent scrolling for the sticky sidebar (can be moved to style.css) */
-    .sidebar-stack {
-      max-height: calc(100vh - 90px);
-      overflow-y: auto;
-      overscroll-behavior: contain;
-      padding-right: 4px;
-    }
-
-    /* Subtle dark scrollbar matching your theme */
-    .sidebar-stack::-webkit-scrollbar {
-      width: 6px;
-    }
-    .sidebar-stack::-webkit-scrollbar-track {
-      background: transparent;
-    }
-    .sidebar-stack::-webkit-scrollbar-thumb {
-      background: #3f3f46;
-      border-radius: 3px;
-    }
-    .sidebar-stack::-webkit-scrollbar-thumb:hover {
-      background: #86efac;
-    }
-
-    /* Collapsible sidebar dropdown styling */
+    /* Collapsible sidebar dropdown styling (can be moved to style.css) */
     .side-menu details summary {
       cursor: pointer;
       list-style: none;
@@ -40,20 +17,55 @@
       font-weight: 700;
       margin-bottom: 0;
       user-select: none;
+      padding: 4px 2px;
+      border-radius: 6px;
+      transition: color 0.15s ease;
+    }
+    .side-menu details summary:hover {
+      color: #86efac;
     }
     .side-menu details summary::-webkit-details-marker {
       display: none;
     }
     .side-menu details summary::after {
-      content: "▸";
+      content: "▼";
+      font-size: 0.85rem;
       color: #86efac;
-      transition: transform 0.2s ease;
+      background-color: #14532d;
+      padding: 4px 8px;
+      border-radius: 5px;
+      line-height: 1;
+      transition: transform 0.2s ease, background-color 0.2s ease;
     }
     .side-menu details[open] summary {
       margin-bottom: 10px;
     }
     .side-menu details[open] summary::after {
-      transform: rotate(90deg);
+      transform: rotate(180deg);
+    }
+
+    /* Inner scrollable container inside the dropdown box */
+    .dropdown-scroll {
+      max-height: 280px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding-right: 4px;
+    }
+
+    /* Subtle dark scrollbar matching your theme */
+    .dropdown-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .dropdown-scroll::-webkit-scrollbar-track {
+      background: #18181b;
+      border-radius: 3px;
+    }
+    .dropdown-scroll::-webkit-scrollbar-thumb {
+      background: #3f3f46;
+      border-radius: 3px;
+    }
+    .dropdown-scroll::-webkit-scrollbar-thumb:hover {
+      background: #86efac;
     }
   </style>
 </head>
@@ -79,24 +91,26 @@
       <div class="side-menu">
         <details>
           <summary>Bosses</summary>
-          <a href="#steward" class="active">Steward (B1F)</a>
-          <a href="#chambrea">Chambrea (5F)</a>
-          <a href="#kruller">Kruller (3F)</a>
-          <a href="#chef-soulffle">Chef Soulfflé (2F)</a>
-          <a href="#amadeus">Amadeus Wolfgeist (4F)</a>
-          <a href="#king-macfrights">King MacFrights (6F)</a>
-          <a href="#dr-potter">Dr. Potter (7F)</a>
-          <a href="#kaiju">Kaiju (8F)</a>
-          <a href="#polterkitty-1">Polterkitty 1</a>
-          <a href="#ug">Ug (9F)</a>
-          <a href="#serpci">Serpci (10F)</a>
-          <a href="#nikki-lindsey-ginny">Nikki, Lindsey & Ginny (11F)</a>
-          <a href="#captain-fishook">Captain Fishook (12F)</a>
-          <a href="#johnny-deepend">Johnny Deepend (13F)</a>
-          <a href="#polterkitty-2">Polterkitty 2</a>
-          <a href="#dj-phantasmagloria">DJ Phantasmagloria (14F)</a>
-          <a href="#hellen-gravely">Hellen Gravely (15F)</a>
-          <a href="#king-boo">King Boo</a>
+          <div class="dropdown-scroll">
+            <a href="#steward" class="active">Steward (B1F)</a>
+            <a href="#chambrea">Chambrea (5F)</a>
+            <a href="#kruller">Kruller (3F)</a>
+            <a href="#chef-soulffle">Chef Soulfflé (2F)</a>
+            <a href="#amadeus">Amadeus Wolfgeist (4F)</a>
+            <a href="#king-macfrights">King MacFrights (6F)</a>
+            <a href="#dr-potter">Dr. Potter (7F)</a>
+            <a href="#kaiju">Kaiju (8F)</a>
+            <a href="#polterkitty-1">Polterkitty 1</a>
+            <a href="#ug">Ug (9F)</a>
+            <a href="#serpci">Serpci (10F)</a>
+            <a href="#nikki-lindsey-ginny">Nikki, Lindsey & Ginny (11F)</a>
+            <a href="#captain-fishook">Captain Fishook (12F)</a>
+            <a href="#johnny-deepend">Johnny Deepend (13F)</a>
+            <a href="#polterkitty-2">Polterkitty 2</a>
+            <a href="#dj-phantasmagloria">DJ Phantasmagloria (14F)</a>
+            <a href="#hellen-gravely">Hellen Gravely (15F)</a>
+            <a href="#king-boo">King Boo</a>
+          </div>
         </details>
       </div>
 
