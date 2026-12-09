@@ -22,10 +22,10 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 2px;
+      gap: 4px;
       width: 100%;
       box-sizing: border-box;
-      padding: 15px 15px 10px;
+      padding: 15px 15px 12px;
       font-size: 1.1rem;
       font-weight: 700;
       line-height: 1.2;
@@ -43,11 +43,15 @@
       display: none;
     }
 
+    /* Crisp CSS chevron instead of chunky Unicode triangle */
     .side-menu.dropdown-box details summary::after {
-      content: "▼";
-      font-size: 0.65rem;
-      color: #86efac;
-      line-height: 1;
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-right: 2px solid #86efac;
+      border-bottom: 2px solid #86efac;
+      transform: rotate(45deg);
+      margin-bottom: 2px;
       transition: transform 0.2s ease;
     }
 
@@ -56,7 +60,9 @@
     }
 
     .side-menu.dropdown-box details[open] summary::after {
-      transform: rotate(180deg);
+      transform: rotate(-135deg);
+      margin-top: 3px;
+      margin-bottom: 0;
     }
 
     /* Inner scrollable container inside the dropdown box */
