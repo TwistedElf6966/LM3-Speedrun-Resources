@@ -20,12 +20,11 @@
       cursor: pointer;
       list-style: none;
       display: flex;
-      flex-direction: column;
+      justify-content: center;
       align-items: center;
-      gap: 4px;
       width: 100%;
       box-sizing: border-box;
-      padding: 15px 15px 12px;
+      padding: 15px 16px;
       font-size: 1.1rem;
       font-weight: 700;
       line-height: 1.2;
@@ -34,25 +33,43 @@
       transition: background-color 0.15s ease, color 0.15s ease;
     }
 
-    .side-menu.dropdown-box details summary:hover {
+    /* Balances the arrow on the right so "Bosses" stays true-centered */
+    .side-menu.dropdown-box details summary::before {
+      content: "";
+      width: 13px;
+      flex-shrink: 0;
+    }
+
+    .side-menu.dropdown-box details summary::after {
+      content: "";
+      width: 6px;
+      height: 6px;
+      margin-left: 7px;
+      margin-bottom: 2px;
+      flex-shrink: 0;
+      border-right: 2px solid #86efac;
+      border-bottom: 2px solid #86efac;
+      transform: rotate(45deg);
+      opacity: 0;
+      transition: opacity 0.15s ease, transform 0.2s ease;
+    }
+
+    .side-menu.dropdown-box details summary:hover,
+    .side-menu.dropdown-box details summary:focus-visible {
       color: #86efac;
       background-color: rgba(134, 239, 172, 0.06);
+      outline: none;
+    }
+
+    /* Reveal arrow on hover, focus, or when open */
+    .side-menu.dropdown-box details summary:hover::after,
+    .side-menu.dropdown-box details summary:focus-visible::after,
+    .side-menu.dropdown-box details[open] summary::after {
+      opacity: 1;
     }
 
     .side-menu.dropdown-box details summary::-webkit-details-marker {
       display: none;
-    }
-
-    /* Crisp CSS chevron instead of chunky Unicode triangle */
-    .side-menu.dropdown-box details summary::after {
-      content: "";
-      width: 7px;
-      height: 7px;
-      border-right: 2px solid #86efac;
-      border-bottom: 2px solid #86efac;
-      transform: rotate(45deg);
-      margin-bottom: 2px;
-      transition: transform 0.2s ease;
     }
 
     .side-menu.dropdown-box details[open] summary {
