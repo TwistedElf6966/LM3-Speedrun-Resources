@@ -47,22 +47,20 @@
 
     /* PAGE LAYOUT */
     .page-layout {
-      display: flex;
-      margin: 30px 0;
+      margin: 40px 0;
       padding: 0 25px;
-      gap: 35px;
-      align-items: flex-start;
     }
 
     /* STICKY WRAPPER FOR BOTH LEFT BOXES */
     .sidebar-stack {
-      position: sticky;
+      position: fixed;
       top: 85px;
-      width: 230px;
-      flex-shrink: 0;
+      left: 25px;
+      width: 220px;
       display: flex;
       flex-direction: column;
       gap: 16px;
+      z-index: 900;
     }
 
     /* INDIVIDUAL SIDEBAR BOX */
@@ -106,10 +104,8 @@
 
     /* MAIN CONTENT COLUMN */
     main {
-      flex: 1;
       max-width: 850px;
       margin: 0 auto;
-      min-width: 0;
     }
     h1, h2 {
       text-align: center;
