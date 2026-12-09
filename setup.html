@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>LM3 Speedrun Resources</title>
+  <title>Getting Started - LM3 Speedrun Resources</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
     body {
@@ -19,16 +19,23 @@
       border-bottom: 1px solid #eaecef;
       padding: 15px 30px;
       display: flex;
-      gap: 24px;
+      gap: 16px;
+      flex-wrap: wrap;
       z-index: 1000;
     }
     nav a {
       text-decoration: none;
       color: #2c3e50;
       font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 6px;
     }
     nav a:hover {
       color: #42b983;
+    }
+    nav a.active {
+      background-color: #e6f4ea;
+      color: #2c7a4b;
     }
     main {
       max-width: 850px;
@@ -57,7 +64,7 @@
   <!-- STICKY TOP BAR -->
   <nav>
     <a href="index.html">Main Hub</a>
-    <a href="setup.html">Getting Started</a>
+    <a href="setup.html" class="active">Getting Started</a>
     <a href="seed.html">The Seed</a>
     <a href="skills.html">Movement & Combat</a>
     <a href="tech.html">Main Glitches & Strats</a>
@@ -77,7 +84,7 @@
     </ul>
 
     <h1>Any% Tutorial for Beginners</h1>
-    <iframe src="https://youtube.com/embed/AyA5KIsl4os" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/AyA5KIsl4os" allowfullscreen></iframe>
   </main>
 
 </body>
