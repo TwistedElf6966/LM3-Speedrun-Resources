@@ -103,6 +103,10 @@ h1, h2 {
   border-bottom: 1px solid #3f3f46;
   padding-bottom: 8px;
 }
+
+h1.left, h2.left {
+  text-align: left;
+}
 code {
   background: #27272a;
   color: #86efac;
