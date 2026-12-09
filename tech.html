@@ -10,15 +10,17 @@
     .side-menu details summary {
       cursor: pointer;
       list-style: none;
+      position: relative;
       display: flex;
-      justify-content: space-between;
+      justify-content: center;
       align-items: center;
       font-size: 1.1rem;
       font-weight: 700;
       margin-bottom: 0;
       user-select: none;
-      padding: 4px 2px;
+      padding: 4px 28px;
       border-radius: 6px;
+      text-align: center;
       transition: color 0.15s ease;
     }
     .side-menu details summary:hover {
@@ -29,6 +31,8 @@
     }
     .side-menu details summary::after {
       content: "▼";
+      position: absolute;
+      right: 2px;
       font-size: 0.85rem;
       color: #86efac;
       background-color: #14532d;
@@ -50,6 +54,10 @@
       overflow-y: auto;
       overscroll-behavior: contain;
       padding-right: 4px;
+      text-align: center;
+    }
+    .dropdown-scroll a {
+      text-align: center;
     }
 
     /* Subtle dark scrollbar matching your theme */
@@ -92,23 +100,23 @@
         <details>
           <summary>Bosses</summary>
           <div class="dropdown-scroll">
-            <a href="#steward" class="active">Steward (B1F)</a>
-            <a href="#chambrea">Chambrea (5F)</a>
-            <a href="#kruller">Kruller (3F)</a>
-            <a href="#chef-soulffle">Chef Soulfflé (2F)</a>
-            <a href="#amadeus">Amadeus Wolfgeist (4F)</a>
-            <a href="#king-macfrights">King MacFrights (6F)</a>
-            <a href="#dr-potter">Dr. Potter (7F)</a>
-            <a href="#kaiju">Kaiju (8F)</a>
+            <a href="#steward" class="active">Steward</a>
+            <a href="#chambrea">Chambrea</a>
+            <a href="#kruller">Kruller</a>
+            <a href="#chef-soulffle">Chef Soulfflé</a>
+            <a href="#amadeus">Amadeus Wolfgeist</a>
+            <a href="#king-macfrights">King MacFrights</a>
+            <a href="#dr-potter">Dr. Potter</a>
+            <a href="#kaiju">Kaiju</a>
             <a href="#polterkitty-1">Polterkitty 1</a>
-            <a href="#ug">Ug (9F)</a>
-            <a href="#serpci">Serpci (10F)</a>
-            <a href="#nikki-lindsey-ginny">Nikki, Lindsey & Ginny (11F)</a>
-            <a href="#captain-fishook">Captain Fishook (12F)</a>
-            <a href="#johnny-deepend">Johnny Deepend (13F)</a>
+            <a href="#ug">Ug</a>
+            <a href="#serpci">Serpci</a>
+            <a href="#nikki-lindsey-ginny">Nikki, Lindsey & Ginny</a>
+            <a href="#captain-fishook">Captain Fishook</a>
+            <a href="#johnny-deepend">Johnny Deepend</a>
             <a href="#polterkitty-2">Polterkitty 2</a>
-            <a href="#dj-phantasmagloria">DJ Phantasmagloria (14F)</a>
-            <a href="#hellen-gravely">Hellen Gravely (15F)</a>
+            <a href="#dj-phantasmagloria">DJ Phantasmagloria</a>
+            <a href="#hellen-gravely">Hellen Gravely</a>
             <a href="#king-boo">King Boo</a>
           </div>
         </details>
@@ -121,42 +129,42 @@
       <h1>Main Glitches & Strats</h1>
 
       <div id="steward" class="strat-section">
-        <h2>Steward (B1F)</h2>
+        <h2>Steward</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="chambrea" class="strat-section">
-        <h2>Chambrea (5F)</h2>
+        <h2>Chambrea</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="kruller" class="strat-section">
-        <h2>Kruller (3F)</h2>
+        <h2>Kruller</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="chef-soulffle" class="strat-section">
-        <h2>Chef Soulfflé (2F)</h2>
+        <h2>Chef Soulfflé</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="amadeus" class="strat-section">
-        <h2>Amadeus Wolfgeist (4F)</h2>
+        <h2>Amadeus Wolfgeist</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="king-macfrights" class="strat-section">
-        <h2>King MacFrights (6F)</h2>
+        <h2>King MacFrights</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="dr-potter" class="strat-section">
-        <h2>Dr. Potter (7F)</h2>
+        <h2>Dr. Potter</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="kaiju" class="strat-section">
-        <h2>Kaiju (8F)</h2>
+        <h2>Kaiju</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
@@ -166,27 +174,27 @@
       </div>
 
       <div id="ug" class="strat-section">
-        <h2>Ug (9F)</h2>
+        <h2>Ug</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="serpci" class="strat-section">
-        <h2>Serpci (10F)</h2>
+        <h2>Serpci</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="nikki-lindsey-ginny" class="strat-section">
-        <h2>Nikki, Lindsey & Ginny (11F)</h2>
+        <h2>Nikki, Lindsey & Ginny</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="captain-fishook" class="strat-section">
-        <h2>Captain Fishook (12F)</h2>
+        <h2>Captain Fishook</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="johnny-deepend" class="strat-section">
-        <h2>Johnny Deepend (13F)</h2>
+        <h2>Johnny Deepend</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
@@ -196,12 +204,12 @@
       </div>
 
       <div id="dj-phantasmagloria" class="strat-section">
-        <h2>DJ Phantasmagloria (14F)</h2>
+        <h2>DJ Phantasmagloria</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
       <div id="hellen-gravely" class="strat-section">
-        <h2>Hellen Gravely (15F)</h2>
+        <h2>Hellen Gravely</h2>
         <p>Explanation and GIF/video here.</p>
       </div>
 
@@ -213,10 +221,20 @@
 
   </div>
 
-  <!-- HIGHLIGHTS SELECTED STRAT ON CLICK & SCROLL -->
+  <!-- HIGHLIGHTS SELECTED STRAT ON CLICK & SCROLL + CLOSES DROPDOWN ON OUTSIDE CLICK -->
   <script>
     const sideLinks = document.querySelectorAll('.side-menu a');
     const sections = document.querySelectorAll('.strat-section');
+    const dropdowns = document.querySelectorAll('.side-menu details');
+
+    // Close any open dropdown when clicking outside of it
+    document.addEventListener('click', (e) => {
+      dropdowns.forEach(details => {
+        if (details.hasAttribute('open') && !details.contains(e.target)) {
+          details.removeAttribute('open');
+        }
+      });
+    });
 
     sideLinks.forEach(link => {
       link.addEventListener('click', () => {
