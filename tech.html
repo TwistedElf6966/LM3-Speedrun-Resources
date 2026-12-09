@@ -5,106 +5,6 @@
   <title>Main Glitches & Strats - LM3 Speedrun Resources</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
-  <style>
-    /* Collapsible sidebar dropdown styling (can be moved to style.css) */
-    .side-menu.dropdown-box {
-      padding: 0;
-      overflow: hidden;
-    }
-
-    .side-menu.dropdown-box details {
-      width: 100%;
-    }
-
-    .side-menu.dropdown-box details summary {
-      cursor: pointer;
-      list-style: none;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      width: 100%;
-      box-sizing: border-box;
-      padding: 15px 16px;
-      font-size: 1.1rem;
-      font-weight: 700;
-      line-height: 1.2;
-      user-select: none;
-      text-align: center;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    /* Balances the arrow on the right so "Bosses" stays true-centered */
-    .side-menu.dropdown-box details summary::before {
-      content: "";
-      width: 13px;
-      flex-shrink: 0;
-    }
-
-    .side-menu.dropdown-box details summary::after {
-      content: "";
-      width: 6px;
-      height: 6px;
-      margin-left: 7px;
-      margin-bottom: 2px;
-      flex-shrink: 0;
-      border-right: 2px solid #86efac;
-      border-bottom: 2px solid #86efac;
-      transform: rotate(45deg);
-      opacity: 0;
-      transition: opacity 0.15s ease;
-    }
-
-    .side-menu.dropdown-box details summary:hover {
-      color: #86efac;
-      background-color: rgba(134, 239, 172, 0.06);
-    }
-
-    .side-menu.dropdown-box details summary:focus {
-      outline: none;
-    }
-
-    /* Reveal arrow strictly on hover */
-    .side-menu.dropdown-box details summary:hover::after {
-      opacity: 1;
-    }
-
-    .side-menu.dropdown-box details summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .side-menu.dropdown-box details[open] summary {
-      border-bottom: 1px solid #3f3f46;
-    }
-
-    /* Inner scrollable container inside the dropdown box */
-    .dropdown-scroll {
-      max-height: 280px;
-      overflow-y: auto;
-      overscroll-behavior: contain;
-      padding: 10px 12px;
-      text-align: center;
-    }
-
-    .dropdown-scroll a {
-      text-align: center;
-    }
-
-    /* Subtle dark scrollbar matching your theme */
-    .dropdown-scroll::-webkit-scrollbar {
-      width: 6px;
-    }
-    .dropdown-scroll::-webkit-scrollbar-track {
-      background: #18181b;
-      border-radius: 3px;
-    }
-    .dropdown-scroll::-webkit-scrollbar-thumb {
-      background: #3f3f46;
-      border-radius: 3px;
-    }
-    .dropdown-scroll::-webkit-scrollbar-thumb:hover {
-      background: #86efac;
-    }
-  </style>
 </head>
 <body>
 
@@ -124,7 +24,7 @@
     <!-- STICKY LEFT SIDEBAR -->
     <aside class="sidebar-stack">
 
-      <!-- BOSSES DROPDOWN -->
+      <!-- BOX 1: BOSSES DROPDOWN -->
       <div class="side-menu dropdown-box">
         <details>
           <summary>Bosses</summary>
@@ -151,110 +51,100 @@
         </details>
       </div>
 
+      <!-- BOX 2: SKIPS DROPDOWN -->
+      <div class="side-menu dropdown-box">
+        <details>
+          <summary>Skips</summary>
+          <div class="dropdown-scroll">
+            <a href="#gooigi-tutorial">Gooigi Tutorial</a>
+            <a href="#amadeus-skip">Amadeus Skip</a>
+            <a href="#6f-gate-skip">6F Gate Skip</a>
+            <a href="#6f-skip">6F Skip</a>
+            <a href="#7f-vine-skip">7F Vine Skip</a>
+            <a href="#torch-warp-early">Torch Warp / Early</a>
+            <a href="#trashcan-skip">Trashcan Skip</a>
+            <a href="#pk1-atrium">PK1 Atrium</a>
+            <a href="#sewer-skip">Sewer Skip</a>
+            <a href="#stage-gauntlet-skip">Stage Gauntlet Skip</a>
+            <a href="#b2r-slinker-skip">B2R Slinker Skip</a>
+            <a href="#12f-ladder-skip">12F Ladder Skip</a>
+            <a href="#weight-room-skip">Weight Room Skip</a>
+            <a href="#14f-goob-fight-skip">14F Goob Fight Skip</a>
+            <a href="#15f-railing-push">15F Railing Push</a>
+            <a href="#15f-gauntlet-skip">15F Gauntlet Skip</a>
+            <a href="#15f-bathroom-skip">15F Bathroom Skip</a>
+            <a href="#mario-skip">Mario Skip</a>
+          </div>
+        </details>
+      </div>
+
     </aside>
 
     <!-- MAIN CONTENT AREA -->
     <main>
       <h1>Main Glitches & Strats</h1>
 
-      <div id="steward" class="strat-section">
-        <h2>Steward</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
+      <!-- BOSSES SECTIONS -->
+      <div id="steward" class="strat-section"><h2>Steward</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="chambrea" class="strat-section"><h2>Chambrea</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="kruller" class="strat-section"><h2>Kruller</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="chef-soulffle" class="strat-section"><h2>Chef Soulfflé</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="amadeus" class="strat-section"><h2>Amadeus Wolfgeist</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="king-macfrights" class="strat-section"><h2>King MacFrights</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="dr-potter" class="strat-section"><h2>Dr. Potter</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="kaiju" class="strat-section"><h2>Kaiju</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="polterkitty-1" class="strat-section"><h2>Polterkitty 1</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="ug" class="strat-section"><h2>Ug</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="serpci" class="strat-section"><h2>Serpci</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="nikki-lindsey-ginny" class="strat-section"><h2>Nikki, Lindsey & Ginny</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="captain-fishook" class="strat-section"><h2>Captain Fishook</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="johnny-deepend" class="strat-section"><h2>Johnny Deepend</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="polterkitty-2" class="strat-section"><h2>Polterkitty 2</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="dj-phantasmagloria" class="strat-section"><h2>DJ Phantasmagloria</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="hellen-gravely" class="strat-section"><h2>Hellen Gravely</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="king-boo" class="strat-section"><h2>King Boo</h2><p>Explanation and GIF/video here.</p></div>
 
-      <div id="chambrea" class="strat-section">
-        <h2>Chambrea</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="kruller" class="strat-section">
-        <h2>Kruller</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="chef-soulffle" class="strat-section">
-        <h2>Chef Soulfflé</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="amadeus" class="strat-section">
-        <h2>Amadeus Wolfgeist</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="king-macfrights" class="strat-section">
-        <h2>King MacFrights</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="dr-potter" class="strat-section">
-        <h2>Dr. Potter</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="kaiju" class="strat-section">
-        <h2>Kaiju</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="polterkitty-1" class="strat-section">
-        <h2>Polterkitty 1</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="ug" class="strat-section">
-        <h2>Ug</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="serpci" class="strat-section">
-        <h2>Serpci</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="nikki-lindsey-ginny" class="strat-section">
-        <h2>Nikki, Lindsey & Ginny</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="captain-fishook" class="strat-section">
-        <h2>Captain Fishook</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="johnny-deepend" class="strat-section">
-        <h2>Johnny Deepend</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="polterkitty-2" class="strat-section">
-        <h2>Polterkitty 2</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="dj-phantasmagloria" class="strat-section">
-        <h2>DJ Phantasmagloria</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="hellen-gravely" class="strat-section">
-        <h2>Hellen Gravely</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
-
-      <div id="king-boo" class="strat-section">
-        <h2>King Boo</h2>
-        <p>Explanation and GIF/video here.</p>
-      </div>
+      <!-- SKIPS SECTIONS -->
+      <div id="gooigi-tutorial" class="strat-section"><h2>Gooigi Tutorial</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="amadeus-skip" class="strat-section"><h2>Amadeus Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="6f-gate-skip" class="strat-section"><h2>6F Gate Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="6f-skip" class="strat-section"><h2>6F Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="7f-vine-skip" class="strat-section"><h2>7F Vine Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="torch-warp-early" class="strat-section"><h2>Torch Warp / Early</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="trashcan-skip" class="strat-section"><h2>Trashcan Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="pk1-atrium" class="strat-section"><h2>PK1 Atrium</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="sewer-skip" class="strat-section"><h2>Sewer Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="stage-gauntlet-skip" class="strat-section"><h2>Stage Gauntlet Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="b2r-slinker-skip" class="strat-section"><h2>B2R Slinker Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="12f-ladder-skip" class="strat-section"><h2>12F Ladder Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="weight-room-skip" class="strat-section"><h2>Weight Room Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="14f-goob-fight-skip" class="strat-section"><h2>14F Goob Fight Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="15f-railing-push" class="strat-section"><h2>15F Railing Push</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="15f-gauntlet-skip" class="strat-section"><h2>15F Gauntlet Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="15f-bathroom-skip" class="strat-section"><h2>15F Bathroom Skip</h2><p>Explanation and GIF/video here.</p></div>
+      <div id="mario-skip" class="strat-section"><h2>Mario Skip</h2><p>Explanation and GIF/video here.</p></div>
     </main>
 
   </div>
 
-  <!-- HIGHLIGHTS SELECTED STRAT ON CLICK & SCROLL + CLOSES DROPDOWN ON OUTSIDE CLICK -->
+  <!-- HIGHLIGHTS SELECTED STRAT ON CLICK & SCROLL + DROPDOWN CONTROLS -->
   <script>
     const sideLinks = document.querySelectorAll('.side-menu a');
     const sections = document.querySelectorAll('.strat-section');
     const dropdowns = document.querySelectorAll('.side-menu details');
+
+    // Only keep one dropdown open at a time so all boxes stay visible
+    dropdowns.forEach(details => {
+      details.addEventListener('toggle', () => {
+        if (details.open) {
+          dropdowns.forEach(other => {
+            if (other !== details && other.hasAttribute('open')) {
+              other.removeAttribute('open');
+            }
+          });
+        }
+      });
+    });
 
     // Close any open dropdown when clicking outside of it and clear focus
     document.addEventListener('click', (e) => {
