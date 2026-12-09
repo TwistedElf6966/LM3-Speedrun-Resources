@@ -1,6 +1,6 @@
 # Luigi's Mansion 3 Speedrun Resource Document
 
-This is the central resource site for routes, tricks, setup guides, and LiveSplit files.
+This is a working resource document for LM3.
 
 ## Creation Date
 December 8th, 2026
